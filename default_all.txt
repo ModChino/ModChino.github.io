@@ -13,7 +13,6 @@ http://t.overflow.biz:6969/announce
 http://torrentsmd.com:8080/announce
 http://tr.nyacat.pw:80/announce
 http://tracker.23794.top:6969/announce
-http://tracker.bittor.pw:1337/announce
 http://tracker.dhitechnical.com:6969/announce
 http://tracker.dler.com:6969/announce
 http://tracker.dler.org:6969/announce
@@ -93,10 +92,10 @@ udp://t.overflow.biz:6969/announce
 udp://t1.itrus.su:1212/announce
 udp://t2.itrus.su:1212/announce
 udp://torrent.tracker.durukanbal.com:6969/announce
+udp://tr.btube3.com:2010/announce
 udp://tr4ck3r.duckdns.org:6969/announce
 udp://tracker-udp.gbitt.info:80/announce
 udp://tracker.004430.xyz:1337/announce
-udp://tracker.23794.top:6969/announce
 udp://tracker.alt.cx:6969/announce
 udp://tracker.bittor.pw:1337/announce
 udp://tracker.bunk.im:6969/announce
@@ -111,6 +110,7 @@ udp://tracker.evergarden.uk:1914/announce
 udp://tracker.farted.net:6969/announce
 udp://tracker.fastpeer.top:6969/announce
 udp://tracker.filemail.com:6969/announce
+udp://tracker.flatuslifir.is:6969/announce
 udp://tracker.fnix.net:6969/announce
 udp://tracker.gmi.gd:6969/announce
 udp://tracker.ilibr.org:6969/announce
@@ -128,6 +128,7 @@ udp://tracker.skynetcloud.site:6969/announce
 udp://tracker.skyts.net:6969/announce
 udp://tracker.startwork.cv:1337/announce
 udp://tracker.t-rb.org:6969/announce
+udp://tracker.theoks.net:6969/announce
 udp://tracker.torrent.eu.org:451/announce
 udp://tracker.torrents.observer:80/announce
 udp://tracker.transfur.org:6969/announce
@@ -428,6 +429,7 @@ http://tracker.nucozer-tracker.ml:2710/announce
 https://tracker.dnlab.net/announce
 http://tracker.breizh.pm:6969/announce
 http://www.tribalmixes.com:80/announce.php
+http://tracker.bittor.pw:1337/announce
 udp://tracker.sylphix.com:6969/announce
 http://tracker.trackerfix.com/announce
 udp://chouchou.top:8080/announce
