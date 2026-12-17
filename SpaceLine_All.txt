@@ -74,6 +74,10 @@ https://t1.hloli.org:443/announce
 
 https://tr.abiir.top:443/announce
 
+https://tr.abir.ga:443/announce
+
+https://tr.burnabyhighstar.com:443/announce
+
 https://tr.nyacat.pw:443/announce
 
 https://track3r.site:443/announce
@@ -123,6 +127,8 @@ udp://admin.52ywp.com:6969/announce
 udp://anime-tracker.aruku.kro.kr:8081/announce
 
 udp://announce.augrains.com:6969/announce
+
+udp://archive.torrentonline.cc:42069/announce
 
 udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
 
@@ -242,6 +248,8 @@ udp://tracker.peerfect.org:6969/announce
 
 udp://tracker.playground.ru:6969/announce
 
+udp://tracker.plx.im:6969/announce
+
 udp://tracker.qu.ax:6969/announce
 
 udp://tracker.skynetcloud.site:6969/announce
@@ -251,6 +259,8 @@ udp://tracker.skyts.net:6969/announce
 udp://tracker.startwork.cv:1337/announce
 
 udp://tracker.t-rb.org:6969/announce
+
+udp://tracker.theoks.net:6969/announce
 
 udp://tracker.torrent.eu.org:451/announce
 
@@ -360,8 +370,6 @@ https://tracker.kuroy.me/announce
 
 http://tracker.anirena.com:80/announce
 
-https://tr.abir.ga:443/announce
-
 https://tracker.tamersunion.org/announce
 
 http://btx.anifilm.tv:80/announce.php
@@ -419,8 +427,6 @@ https://tracker.lilithraws.cf:443/announce
 https://tracker.parrotsec.org/announce
 
 https://tracker.dmhy.pw/announce
-
-https://tr.burnabyhighstar.com:443/announce
 
 http://60-fps.org:80/bt:80/announce.php
 
